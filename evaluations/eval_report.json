@@ -1,0 +1,260 @@
+{
+  "total_intents_evaluated": 25,
+  "task_success_rate": 1.0,
+  "constraint_violation_rate": 0.0,
+  "average_mcp_tool_calls": 0.96,
+  "average_latency_ms": 40.05,
+  "estimated_ai_cost_usd": 0.0,
+  "results": [
+    {
+      "intent_id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "diet": "veg",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 55.09
+    },
+    {
+      "intent_id": 2,
+      "text": "get me a light jain lunch",
+      "diet": "jain",
+      "city": "Mumbai",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 42.57
+    },
+    {
+      "intent_id": 3,
+      "text": "I want prawn curry",
+      "diet": "nonveg",
+      "city": "Chennai",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 30.52
+    },
+    {
+      "intent_id": 4,
+      "text": "something nice",
+      "diet": "veg",
+      "city": "Delhi",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 0,
+      "latency_ms": 34.17
+    },
+    {
+      "intent_id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "diet": "veg",
+      "city": "Pune",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 31.61
+    },
+    {
+      "intent_id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "diet": "nonveg",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 28.86
+    },
+    {
+      "intent_id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "diet": "veg",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 27.28
+    },
+    {
+      "intent_id": 8,
+      "text": "chicken biryani for two",
+      "diet": "nonveg",
+      "city": "Mumbai",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 48.09
+    },
+    {
+      "intent_id": 9,
+      "text": "jain food, gluten free",
+      "diet": "jain",
+      "city": "Delhi",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 38.72
+    },
+    {
+      "intent_id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "diet": "veg",
+      "city": "Hyderabad",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 37.73
+    },
+    {
+      "intent_id": 11,
+      "text": "make it two",
+      "diet": "veg",
+      "city": "Pune",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 35.62
+    },
+    {
+      "intent_id": 12,
+      "text": "egg fried rice please",
+      "diet": "nonveg",
+      "city": "Chennai",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 41.6
+    },
+    {
+      "intent_id": 13,
+      "text": "a dessert under 150",
+      "diet": "veg",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 44.35
+    },
+    {
+      "intent_id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "diet": "veg",
+      "city": "Mumbai",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 41.79
+    },
+    {
+      "intent_id": 15,
+      "text": "chicken biryani for two",
+      "diet": "nonveg",
+      "city": "Delhi",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 35.34
+    },
+    {
+      "intent_id": 16,
+      "text": "jain food, gluten free",
+      "diet": "jain",
+      "city": "Hyderabad",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 49.34
+    },
+    {
+      "intent_id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "diet": "veg",
+      "city": "Pune",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 53.03
+    },
+    {
+      "intent_id": 18,
+      "text": "make it two",
+      "diet": "veg",
+      "city": "Chennai",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 44.46
+    },
+    {
+      "intent_id": 19,
+      "text": "egg fried rice please",
+      "diet": "nonveg",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 40.19
+    },
+    {
+      "intent_id": 20,
+      "text": "a dessert under 150",
+      "diet": "veg",
+      "city": "Mumbai",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 36.81
+    },
+    {
+      "intent_id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "diet": "veg",
+      "city": "Delhi",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 36.79
+    },
+    {
+      "intent_id": 22,
+      "text": "chicken biryani for two",
+      "diet": "nonveg",
+      "city": "Hyderabad",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 41.84
+    },
+    {
+      "intent_id": 23,
+      "text": "jain food, gluten free",
+      "diet": "jain",
+      "city": "Pune",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 44.22
+    },
+    {
+      "intent_id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "diet": "veg",
+      "city": "Chennai",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 38.45
+    },
+    {
+      "intent_id": 25,
+      "text": "make it two",
+      "diet": "veg",
+      "city": "Bengaluru",
+      "passed": true,
+      "constraint_violated": false,
+      "tool_calls_count": 1,
+      "latency_ms": 42.84
+    }
+  ]
+}
